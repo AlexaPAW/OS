@@ -1,0 +1,21 @@
+## Как пользоваться:
+
+в одном терминале:
+```bash
+    sudo ./proxy
+```
+
+в другом терминале: делать запросы типа
+> https://man7.org/linux/man-pages/man1/curl.1.html
+```bash
+    curl --proxy http://127.0.0.1:80 http://example.com/
+```
+флаги для дебага curl: --trace-ascii log.txt
+                       --verbose
+
+при первом запуске запроса, происходит:
+'''bash
+    [client] запрос
+    [fetch] запрос (origin requested)
+```
+при дальнейших повторениях того же самого запроса, информация уже находится в кэше, поэтому [fetch] не будет

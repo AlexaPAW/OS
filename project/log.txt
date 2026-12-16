@@ -1,0 +1,49 @@
+== Info:   Trying 127.0.0.1:80...
+== Info: Connected to (nil) (127.0.0.1) port 80 (#0)
+=> Send header, 123 bytes (0x7b)
+0000: GET http://example.com/ HTTP/1.1
+0022: Host: example.com
+0035: User-Agent: curl/7.81.0
+004e: Accept: */*
+005b: Proxy-Connection: Keep-Alive
+0079: 
+== Info: Mark bundle as not supporting multiuse
+== Info: HTTP 1.0, assume close after body
+<= Recv header, 17 bytes (0x11)
+0000: HTTP/1.0 200 OK
+<= Recv header, 37 bytes (0x25)
+0000: Date: Thu, 03 Dec 2026 04:12:53 GMT
+<= Recv header, 40 bytes (0x28)
+0000: Content-Type: text/html; charset=utf-8
+<= Recv header, 20 bytes (0x14)
+0000: Server: cloudflare
+<= Recv header, 46 bytes (0x2e)
+0000: Last-Modified: Tue, 01 Dec 2026 17:44:20 GMT
+<= Recv header, 18 bytes (0x12)
+0000: Allow: GET, HEAD
+<= Recv header, 22 bytes (0x16)
+0000: Accept-Ranges: bytes
+<= Recv header, 8 bytes (0x8)
+0000: Age: 2
+<= Recv header, 22 bytes (0x16)
+0000: cf-cache-status: HIT
+<= Recv header, 30 bytes (0x1e)
+0000: CF-RAY: a63fbc50081a098f-FRA
+<= Recv header, 30 bytes (0x1e)
+0000: alt-svc: h3=":443"; ma=86400
+<= Recv header, 19 bytes (0x13)
+0000: Connection: close
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv data, 577 bytes (0x241)
+0000: <!doctype html><html lang=en><head><meta charset=utf-8><link rel
+0040: =icon href=data:,><meta name=viewport content="width=device-widt
+0080: h,initial-scale=1"><title>Example Domain</title><style>html{colo
+00c0: r-scheme:light dark;background:light-dark(#eee,#222)}body{font:1
+0100: 6px/1.6 system-ui,sans-serif;max-width:26em;margin:auto;padding:
+0140: 25vh 2em 2em;text-align:center}</style></head><body><p>This doma
+0180: in is for use in documentation examples without needing permissi
+01c0: on. This is not a service; avoid relying on it for testing and m
+0200: onitoring purposes.</p><script src=/s.js></script></body></html>
+0240: .
+== Info: Closing connection 0
